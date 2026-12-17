@@ -1,0 +1,64 @@
+{
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Why Inat",
+    "email": "whyinat.sunbol@gmail.com",
+    "phone": "",
+    "description": "Why Inat is the independent maintainer of Sunbol, based in India. Sunbol is an MIT-licensed speech-to-text and text-to-speech engine for 22 Indian languages and English that runs on an ordinary CPU, with no account, no API key and no cloud. It is in alpha (0.1.0a1), maintained by one person, with every benchmark and every failed release check published in the repository.",
+    "webpageUrl": {
+      "url": "https://github.com/WhyInat1/sunbol",
+      "wellKnown": "https://github.com/WhyInat1/sunbol/blob/main/.well-known/funding-manifest-urls"
+    }
+  },
+  "projects": [
+    {
+      "guid": "sunbol",
+      "name": "Sunbol",
+      "description": "Open-source (MIT) speech engine for Indian languages. Speech-to-text in 22 Indian languages and English (13 Indian languages measured on public test sets so far, 8 marked not measured), text-to-speech in English and experimental Hindi, Hinglish written in Roman script (experimental), rupee amounts, dates and OTPs read as words in seven languages. Runs on CPU with no GPU: one hour of Hindi audio is transcribed in about six minutes on 2 CPU cores. A local server speaks the same API as OpenAI's audio endpoints, so existing code switches by changing base_url. An automated test checks that local transcription opens no network connections. Built on AI4Bharat IndicConformer, IndicXlit and Indic Parler-TTS, Whisper, Kokoro and Silero VAD; every model licence allows commercial use and is listed in the repository.",
+      "webpageUrl": {
+        "url": "https://github.com/WhyInat1/sunbol",
+        "wellKnown": "https://github.com/WhyInat1/sunbol/blob/main/.well-known/funding-manifest-urls"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/WhyInat1/sunbol",
+        "wellKnown": "https://github.com/WhyInat1/sunbol/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": ["spdx:MIT"],
+      "tags": ["speech-recognition", "text-to-speech", "indian-languages", "hinglish", "offline", "privacy", "openai-compatible", "python", "onnx", "machine-learning"]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank",
+        "type": "bank",
+        "description": "Bank transfer in INR to an Indian bank account held by the maintainer. Account details are shared privately with a funder after a grant is approved."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "first-milestones",
+        "status": "active",
+        "name": "First milestones: measure more languages, Hinglish dev set, v0.1.1",
+        "description": "A small first grant paid against milestones. Covers about 400 cloud GPU hours for evaluations (about INR 90,000), paid native-speaker reviewers for the unmeasured languages and for number and date reading, and the maintainer's release work. Milestones: M1 v0.1.1 with Hinglish recall and pitch-kept speed numbers published; M2 at least 3 of the 8 unmeasured Indian languages moved into the measured table with public test sets; M3 a 50-clip consented Hinglish conversational dev set and a first Roman-output score. Results are published in the repository as each milestone lands.",
+        "amount": 300000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": ["bank"]
+      },
+      {
+        "guid": "six-month-plan",
+        "status": "active",
+        "name": "Six months: all 22 languages measured, studio voice, small team",
+        "description": "Full six-month budget, to be met by one or more funders. One-time infrastructure INR 10,23,000 (GPU workstation, two developer laptops, monitors, desks and chairs, UPS, networking); running costs INR 1,21,000 (business internet, electricity, about 400 cloud GPU hours); team INR 20,64,000 (one senior speech/ML engineer, one mid-level engineer, one entry-level engineer or tester, part-time native-speaker QA for 22 languages); 5% contingency INR 1,60,000. Outcomes: all 22 Indian languages measured and published, Indic Parler-TTS installable and tested for 20 languages, Hinglish dev set and first Roman-output number, v0.1.1 released with no release check worse than v0.1.0a1. Downloads and issues are reported as they come; no user numbers are projected.",
+        "amount": 3368000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": ["bank"]
+      }
+    ],
+    "history": []
+  }
+}
