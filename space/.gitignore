@@ -1,0 +1,3 @@
+# Built by tools/build_space.sh; uploaded with the Space, not kept in git.
+vendor/*.whl
+legal/

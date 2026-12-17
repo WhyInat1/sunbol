@@ -1,0 +1,727 @@
+/* Sunbol demo and docs pages. One file for both; tools/make_matrix.py copies it to docs/. */
+
+:root {
+  color-scheme: light;
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --ink: #172033;
+  --muted: #4f5a6d;
+  --line: #d3d9e2;
+  --marigold: #f0a202;
+  --marigold-press: #d98f00;
+  --marigold-ink: #1a1200;
+  --accent-text: #8a5800;
+  --peacock: #0b6f75;
+  --danger: #a8231a;
+  --danger-bg: #fdecea;
+  --note-bg: #fff6e0;
+  --ok: #1d6e46;
+  --radius-field: 10px;
+  --radius-box: 14px;
+  --font: "Noto Sans", "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #10141c;
+    --surface: #171d28;
+    --ink: #e7ebf1;
+    --muted: #a3adbd;
+    --line: #2c3545;
+    --marigold: #f5b43c;
+    --marigold-press: #e0a02a;
+    --marigold-ink: #1a1200;
+    --accent-text: #f5b43c;
+    --peacock: #5cc6cc;
+    --danger: #ff9a8f;
+    --danger-bg: #3a1714;
+    --note-bg: #2e2412;
+    --ok: #7fd3a6;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #10141c;
+  --surface: #171d28;
+  --ink: #e7ebf1;
+  --muted: #a3adbd;
+  --line: #2c3545;
+  --marigold: #f5b43c;
+  --marigold-press: #e0a02a;
+  --marigold-ink: #1a1200;
+  --accent-text: #f5b43c;
+  --peacock: #5cc6cc;
+  --danger: #ff9a8f;
+  --danger-bg: #3a1714;
+  --note-bg: #2e2412;
+  --ok: #7fd3a6;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+a {
+  color: var(--peacock);
+  text-underline-offset: 0.18em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--peacock);
+  outline-offset: 2px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.topnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  justify-content: flex-end;
+  font-size: 0.95rem;
+  min-height: 1.5em;
+}
+
+.brand {
+  margin-right: auto;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+/* Headline: the two verbs carry the page; the qualifier sits under them. */
+h1 {
+  margin: 28px 0 12px;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+  font-weight: 800;
+  font-size: clamp(2.4rem, 8vw, 4.6rem);
+}
+
+h1 .h1-rest {
+  display: block;
+  margin-top: 10px;
+  font-size: clamp(1.25rem, 3.2vw, 1.9rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  color: var(--muted);
+}
+
+.page-languages h1 {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+}
+
+.lede {
+  max-width: 62ch;
+  margin: 0 0 40px;
+  font-size: 1.125rem;
+  color: var(--ink);
+}
+
+h2 {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+}
+
+.sub {
+  margin: 0 0 20px;
+  color: var(--muted);
+}
+
+/* What this demo covers, right under the lede. */
+.scope {
+  max-width: 62ch;
+  margin: -28px 0 40px;
+}
+
+/* The AI-generated label sits directly under the player. */
+.ai-label {
+  margin: 8px 0 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.ai-label[hidden],
+.field[hidden] {
+  display: none;
+}
+
+/* Getting-ready banner */
+.banner {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin: -16px 0 32px;
+  padding: 14px 16px;
+  border-left: 4px solid var(--marigold);
+  background: var(--note-bg);
+  border-radius: 0 var(--radius-field) var(--radius-field) 0;
+  max-width: 72ch;
+}
+
+.banner[hidden] {
+  display: none;
+}
+
+.banner.is-error {
+  border-left-color: var(--danger);
+  background: var(--danger-bg);
+}
+
+.banner p {
+  margin: 0;
+}
+
+.spinner {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  border: 3px solid var(--line);
+  border-top-color: var(--accent-text);
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+.is-error .spinner {
+  display: none;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Two tools side by side on wide screens, stacked on phones. */
+.tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px;
+}
+
+@media (min-width: 900px) {
+  .tools {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 0;
+  }
+  .tools > section + section {
+    border-left: 1px solid var(--line);
+    padding-left: 40px;
+  }
+  .tools > section:first-child {
+    padding-right: 40px;
+  }
+}
+
+@media (max-width: 899px) {
+  .tools > section + section {
+    border-top: 1px solid var(--line);
+    padding-top: 32px;
+  }
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  margin: 0 0 16px;
+  min-width: 0;
+}
+
+.field label,
+.label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  align-items: flex-end;
+}
+
+.row > .field {
+  flex: 1 1 180px;
+}
+
+select,
+textarea {
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-field);
+  padding: 10px 12px;
+}
+
+select {
+  min-height: 46px;
+}
+
+textarea {
+  min-height: 132px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+/* Buttons */
+button,
+.btn {
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--muted);
+}
+
+.btn-primary {
+  background: var(--marigold);
+  border-color: var(--marigold);
+  color: var(--marigold-ink);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: var(--marigold-press);
+  border-color: var(--marigold-press);
+}
+
+.btn:disabled,
+.btn[aria-disabled="true"] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-small {
+  min-height: 36px;
+  padding: 6px 14px;
+  font-size: 0.95rem;
+}
+
+/* File picker: the real input is visually hidden; the label is the button. */
+.file-input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.file-input:focus-visible + .btn {
+  outline: 3px solid var(--peacock);
+  outline-offset: 2px;
+}
+
+.file-input:disabled + .btn {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* The record button: the one bold object on the page. Its ring shows the live mic level. */
+.capture {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 20px;
+  margin: 8px 0 16px;
+}
+
+.record {
+  --level: 0;
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 0;
+  background: var(--marigold);
+  color: var(--marigold-ink);
+  flex: none;
+  /* keeps the level ring (8px outside) inside the column edge */
+  margin: 8px 0 8px 8px;
+}
+
+.record::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  border: 3px solid var(--marigold);
+  opacity: calc(0.25 + var(--level) * 0.75);
+  transform: scale(calc(1 + var(--level) * 0.22));
+  transition: transform 80ms linear, opacity 80ms linear;
+}
+
+.record:hover:not(:disabled) {
+  background: var(--marigold-press);
+}
+
+.record:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.record .dot {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--marigold-ink);
+  transition: border-radius 120ms ease, width 120ms ease, height 120ms ease;
+}
+
+.record[aria-pressed="true"] .dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 5px;
+}
+
+.capture-text {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.capture-label {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.timer {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+/* Status lines */
+.status {
+  min-height: 1.55em;
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+
+.btn-primary + .status {
+  margin-top: 12px;
+}
+
+.status.is-error {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.status .hint {
+  display: block;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+/* Result */
+.output {
+  min-height: 132px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-box);
+  background: var(--surface);
+  font-size: 1.25rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.output .placeholder {
+  display: block;
+  font-size: 1.0625rem;
+  color: var(--muted);
+  text-align: left;
+}
+
+.output .advice {
+  display: block;
+  margin-top: 8px;
+  font-size: 1rem;
+  color: var(--ink);
+  text-align: left;
+}
+
+.result-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.result-meta[hidden],
+.choice[hidden],
+.warnings[hidden] {
+  display: none;
+}
+
+.choice {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border-radius: var(--radius-field);
+  background: var(--note-bg);
+}
+
+.choice p {
+  margin: 0 0 10px;
+}
+
+.choice .row {
+  align-items: center;
+}
+
+.choice .btn[aria-pressed="true"] {
+  border-color: var(--ink);
+  box-shadow: inset 0 0 0 1px var(--ink);
+}
+
+.warnings {
+  margin: 12px 0 0;
+  padding-left: 1.2em;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+audio {
+  display: block;
+  width: 100%;
+  margin: 16px 0 0;
+}
+
+audio[hidden] {
+  display: none;
+}
+
+.foot {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.foot p {
+  max-width: 80ch;
+  margin: 0 0 8px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Languages page */
+.callout {
+  max-width: 72ch;
+  padding: 12px 14px;
+  border-left: 4px solid var(--marigold);
+  background: var(--note-bg);
+  border-radius: 0 var(--radius-field) var(--radius-field) 0;
+}
+
+.table-wrap {
+  margin: 24px 0 32px;
+}
+
+.matrix {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+}
+
+.matrix th,
+.matrix td {
+  text-align: left;
+  vertical-align: top;
+  padding: 12px 12px 12px 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: break-word;
+}
+
+.matrix thead th {
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-weight: 600;
+  border-bottom: 2px solid var(--ink);
+}
+
+.matrix tbody th {
+  font-weight: 600;
+  min-width: 8.5em;
+  overflow-wrap: normal;
+}
+
+.matrix td:last-child {
+  min-width: 8em;
+}
+
+.lname,
+.native,
+.nums,
+.cell-note {
+  display: block;
+}
+
+.native {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.nums {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+
+.nums span + span {
+  margin-left: 10px;
+}
+
+.cell-note {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.none {
+  color: var(--muted);
+}
+
+.old {
+  color: var(--accent-text);
+}
+
+.tier {
+  display: inline-block;
+  font-weight: 700;
+}
+
+.tier-good {
+  color: var(--ok);
+}
+
+.tier-fair,
+.tier-basic {
+  color: var(--accent-text);
+}
+
+.tier-experimental {
+  color: var(--danger);
+}
+
+.tier-not-measured {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.rules {
+  padding-left: 1.2em;
+}
+
+.rules li {
+  margin-bottom: 4px;
+}
+
+/* On phones each language becomes a small block instead of a wide table row. */
+@media (max-width: 720px) {
+  .matrix thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .matrix,
+  .matrix tbody,
+  .matrix tr,
+  .matrix th,
+  .matrix td {
+    display: block;
+    width: 100%;
+  }
+  .matrix tr {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .matrix th,
+  .matrix td {
+    border: 0;
+    padding: 2px 0;
+  }
+  .matrix tbody th {
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+  }
+  .matrix td {
+    display: grid;
+    grid-template-columns: 8.5em minmax(0, 1fr);
+    gap: 0 10px;
+  }
+  .matrix td::before {
+    content: attr(data-label);
+    color: var(--muted);
+    font-size: 0.9rem;
+    grid-row: span 4;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

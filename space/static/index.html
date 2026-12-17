@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunbol demo</title>
+<meta name="description" content="Try Sunbol's English demo: speech to text and text to speech. Sunbol itself handles Indian languages and English on your own computer (22 Indian languages supported, 13 measured so far). Free and open source (MIT).">
+<link rel="stylesheet" href="site.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main class="wrap">
+  <nav class="topnav" aria-label="Site">
+    <a class="brand" href="./">Sunbol</a>
+    <a href="languages.html">Languages</a>
+    <a href="https://github.com/WhyInat1/sunbol">Source code</a>
+  </nav>
+
+  <h1>Listen. Speak. <span class="h1-rest">Indian languages and English.</span></h1>
+  <p class="lede">Free and open source (MIT). Speak or upload audio to get text, or type something to hear it. This demo runs on a small free computer, so give it a few seconds.</p>
+  <p class="sub scope" id="demo-scope">This demo currently runs English only. Indian languages work when you run Sunbol on your own computer (see Status in the README).</p>
+
+  <div id="ready" class="banner" role="status" aria-live="polite">
+    <span class="spinner" aria-hidden="true"></span>
+    <p id="ready-text">Getting ready. The speech models are loading, which can take a minute the first time.</p>
+  </div>
+
+  <div class="tools">
+    <section aria-labelledby="listen-h">
+      <h2 id="listen-h">Speech to text</h2>
+      <p class="sub">Record yourself or upload a file. Sunbol writes down what it hears.</p>
+
+      <div class="field">
+        <label for="stt-lang">Language</label>
+        <select id="stt-lang"></select>
+      </div>
+
+      <div class="capture">
+        <button id="record" class="record" type="button" aria-pressed="false" aria-describedby="record-label" disabled>
+          <span class="dot" aria-hidden="true"></span>
+          <span class="sr-only" id="record-sr">Start recording</span>
+        </button>
+        <div class="capture-text">
+          <span id="record-label" class="capture-label">Record</span>
+          <span id="timer" class="timer" aria-hidden="true"></span>
+          <span>
+            <input id="file" class="file-input" type="file" accept="audio/*,.wav,.mp3,.m4a,.ogg,.opus,.flac,.webm" disabled>
+            <label for="file" class="btn btn-small">Upload a file</label>
+          </span>
+        </div>
+      </div>
+
+      <p id="stt-status" class="status" aria-live="polite"></p>
+
+      <div id="output" class="output" aria-live="polite" aria-label="Text"><span class="placeholder" dir="ltr" lang="en">Your text will appear here.</span></div>
+
+      <div id="result-meta" class="result-meta" hidden>
+        <span id="detected"></span>
+        <button id="copy" class="btn btn-small" type="button">Copy text</button>
+      </div>
+
+      <div id="choice" class="choice" hidden>
+        <p>Hindi and Urdu sound almost the same. Which script should Sunbol write in?</p>
+        <div class="row">
+          <button class="btn btn-small" type="button" data-lang="hi" aria-pressed="false">Hindi <span lang="hi">(देवनागरी)</span></button>
+          <button class="btn btn-small" type="button" data-lang="ur" aria-pressed="false">Urdu <span lang="ur" dir="rtl">(اردو)</span></button>
+        </div>
+      </div>
+
+      <ul id="warnings" class="warnings" hidden></ul>
+    </section>
+
+    <section aria-labelledby="speak-h">
+      <h2 id="speak-h">Text to speech</h2>
+      <p class="sub">Type or paste text and Sunbol reads it aloud. Rupee amounts are read in lakh and crore.</p>
+
+      <div class="field">
+        <label for="tts-text">Text</label>
+        <textarea id="tts-text" maxlength="1000" spellcheck="false"></textarea>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <label for="tts-lang">Language</label>
+          <select id="tts-lang"></select>
+        </div>
+        <div class="field" id="tts-voice-field">
+          <label for="tts-voice">Voice</label>
+          <select id="tts-voice"></select>
+        </div>
+      </div>
+
+      <button id="speak" class="btn btn-primary" type="button" disabled>Speak</button>
+      <p id="tts-status" class="status" aria-live="polite"></p>
+      <audio id="player" controls hidden aria-describedby="ai-label"></audio>
+      <p class="sub ai-label" id="ai-label" hidden>AI-generated voice</p>
+    </section>
+  </div>
+
+  <footer class="foot">
+    <p><strong>Privacy.</strong> This demo is run by the Sunbol maintainer (contact: the private reporting form on the <a href="https://github.com/WhyInat1/sunbol/security/advisories/new">Sunbol repository's Security tab</a>). It sends your audio or text to its own server only to make your result, and does not store or log the audio, the text or the result. To limit misuse it keeps a scrambled form of your IP address in memory for about a minute. Hugging Face, which hosts this page, keeps its own logs under its <a href="https://huggingface.co/privacy">privacy policy</a>. Please do not upload other people's voices without their consent. For people 18 and over.</p>
+    <p>Voices you hear here are AI-generated. This English demo uses Whisper for speech to text and Kokoro for the voice; Sunbol's Indian languages are built on AI4Bharat's IndicConformer and Indic Parler-TTS models. Sunbol is not affiliated with AI4Bharat, OpenAI or Hugging Face. To run it on your own computer, see the source code.</p>
+  </footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+ "note": "Results of the first, approved v0.1 build. A sanity comparison only (report only; eval/gates.py flags |dWER| > 3 or |dCER| > 1.5 in either direction): never a gate baseline, and never copied into docs. Natural-375 is per language, pinned, with speed off; per-row decodes and pooled counts were not kept. The gate baseline is eval/data/baseline_rc.json, written by gates.py --set-baseline on the release candidate.",
+ "natural": {
+  "as": {"wer": 21.84, "cer": 6.31}, "bn": {"wer": 13.53, "cer": 3.29}, "en": {"wer": 5.35, "cer": 2.53},
+  "gu": {"wer": 20.08, "cer": 7.15}, "hi": {"wer": 11.43, "cer": 8.91}, "kn": {"wer": 18.24, "cer": 3.88},
+  "ml": {"wer": 27.75, "cer": 7.39}, "mr": {"wer": 17.10, "cer": 3.98}, "ne": {"wer": 28.38, "cer": 9.45},
+  "or": {"wer": 24.85, "cer": 8.03}, "pa": {"wer": 17.79, "cer": 6.62}, "sd": {"wer": 107.56, "cer": 119.78},
+  "ta": {"wer": 28.76, "cer": 14.07}, "te": {"wer": 20.61, "cer": 5.75}, "ur": {"wer": 16.90, "cer": 6.64}
+ },
+ "natural_pooled_indian": null,
+ "clean_pooled_indian": {"wer": 14.89, "cer": 4.32},
+ "kathbath_all": {"wer": 20.7, "cer": 5.5},
+ "kathbath_all_native": {"wer": 19.4, "cer": 4.3},
+ "kathbath_note": "kathbath_all (default script) included 3 Hinglish rows written in Roman letters (32 of 65 hi errors); kathbath_all_native is the same build's native-script figure (hi 10.6 / 4.0) and is the one Kathbath with script native is compared against.",
+ "mucs": {"native": {"wer": 63.79}},
+ "speed_given_oracle_wer": {"atempo/2x": 16.0, "atempo/2.5x": 23.0, "atempo/3x": 43.6, "atempo/4x": 90.8,
+                            "resampled/2x": 12.3, "resampled/3x": 13.5, "resampled/4x": 14.5}
+}

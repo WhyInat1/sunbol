@@ -1,0 +1,14 @@
+# Eval audio, archives and results never go into git (they live in $SUNBOL_DATA).
+*.wav
+*.flac
+*.m4a
+*.mp3
+*.tar
+*.tar.gz
+*.zip
+*.z0[1-9]
+*.part
+*.jsonl
+results/
+__pycache__/
+*.pyc

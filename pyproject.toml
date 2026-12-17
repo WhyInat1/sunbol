@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sunbol"
+version = "0.1.0a1"
+description = "Listen and speak: speech-to-text and text-to-speech for Indian languages and English, on your own computer."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE", "MODEL_LICENSES.md"]
+authors = [{ name = "Sunbol contributors" }]
+requires-python = ">=3.10"
+keywords = ["speech-to-text", "text-to-speech", "asr", "tts", "indian-languages", "hindi", "openai-compatible"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+# Core: speech-to-text for Indian languages (ONNX on CPU) and audio decoding.
+dependencies = [
+    "numpy>=1.24",
+    "onnxruntime>=1.17",
+    "soundfile>=0.12",
+]
+
+[project.optional-dependencies]
+# English speech-to-text engine (Whisper via CTranslate2). Models load from Sunbol's
+# hash-checked cache only.
+whisper = [
+    "faster-whisper>=1.2.1",
+    "av>=12",
+]
+# `sunbol serve`: the local OpenAI-compatible server (built on Starlette directly).
+server = [
+    "starlette>=0.37",
+    "uvicorn>=0.29",
+    "python-multipart>=0.0.9",
+]
+# The light voices (Kokoro, English + experimental Hindi) need no extra: they run on onnxruntime.
+# The studio voice (Indic Parler-TTS) is development only in this version and has no extra;
+# see CONTRIBUTING.md, "The studio voice".
+
+[project.scripts]
+sunbol = "sunbol.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/WhyInat1/sunbol"
+Source = "https://github.com/WhyInat1/sunbol"
+Issues = "https://github.com/WhyInat1/sunbol/issues"
+
+[tool.setuptools]
+package-dir = { "" = "python" }
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["python"]
+include = ["sunbol*"]
+
+[tool.setuptools.package-data]
+sunbol = ["data/*.json", "py.typed"]
+
+[tool.pytest.ini_options]
+pythonpath = ["python"]
+testpaths = ["tests"]
+markers = [
+    "models: needs downloaded models (skipped when they are absent)",
+    "slow: takes more than a few seconds",
+]

@@ -1,0 +1,616 @@
+{
+ "generated_by": "tools/make_matrix.py from tools/languages_data.json; do not edit",
+ "summary": {
+  "scheduled": 22,
+  "measured": 13,
+  "good": 12,
+  "fair": 1,
+  "experimental": [
+   "sd"
+  ],
+  "not_measured": [
+   "brx",
+   "doi",
+   "kok",
+   "ks",
+   "mai",
+   "mni",
+   "sa",
+   "sat"
+  ],
+  "studio_good": 0
+ },
+ "tier_rules": {
+  "Good": "WER 25 or lower, or CER 8 or lower",
+  "Fair": "WER above 25 and up to 40",
+  "Experimental": "WER above 40",
+  "Not measured": "no test yet"
+ },
+ "languages": [
+  {
+   "code": "as",
+   "name": "Assamese",
+   "native": "অসমীয়া",
+   "script": "Bengali-Assamese",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Good",
+    "wer": 18.87,
+    "cer": 5.78,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "bn",
+   "name": "Bengali",
+   "native": "বাংলা",
+   "script": "Bengali-Assamese",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Good",
+    "wer": 16.49,
+    "cer": 4.04,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "brx",
+   "name": "Bodo",
+   "native": "बड़ो",
+   "script": "Devanagari",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Not measured",
+    "wer": null,
+    "cer": null,
+    "test_set": null,
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "doi",
+   "name": "Dogri",
+   "native": "डोगरी",
+   "script": "Devanagari",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Not measured",
+    "wer": null,
+    "cer": null,
+    "test_set": null,
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "gu",
+   "name": "Gujarati",
+   "native": "ગુજરાતી",
+   "script": "Gujarati",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Good",
+    "wer": 24.44,
+    "cer": 11.22,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "hi",
+   "name": "Hindi",
+   "native": "हिन्दी",
+   "script": "Devanagari",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Good",
+    "wer": 12.67,
+    "cer": 4.43,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    },
+    "light": {
+     "voice": "Kokoro Hindi",
+     "quality": "Experimental",
+     "note": "Labelled experimental in this version; reads its own speech back with about 2 of every 100 letters wrong (see Known limits in the README)."
+    }
+   },
+   "numbers": "Numbers read as words",
+   "remeasure": false
+  },
+  {
+   "code": "kn",
+   "name": "Kannada",
+   "native": "ಕನ್ನಡ",
+   "script": "Kannada",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Good",
+    "wer": 18.01,
+    "cer": 3.11,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers read as words",
+   "remeasure": false
+  },
+  {
+   "code": "kok",
+   "name": "Konkani",
+   "native": "कोंकणी",
+   "script": "Devanagari",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Not measured",
+    "wer": null,
+    "cer": null,
+    "test_set": null,
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "ks",
+   "name": "Kashmiri",
+   "native": "کٲشُر",
+   "script": "Perso-Arabic",
+   "dir": "rtl",
+   "scheduled": true,
+   "stt": {
+    "tier": "Not measured",
+    "wer": null,
+    "cer": null,
+    "test_set": null,
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": "Not an official Indic Parler-TTS language; may not work well."
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "mai",
+   "name": "Maithili",
+   "native": "मैथिली",
+   "script": "Devanagari",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Not measured",
+    "wer": null,
+    "cer": null,
+    "test_set": null,
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "ml",
+   "name": "Malayalam",
+   "native": "മലയാളം",
+   "script": "Malayalam",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Good",
+    "wer": 23.01,
+    "cer": 4.13,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers read as words",
+   "remeasure": false
+  },
+  {
+   "code": "mni",
+   "name": "Manipuri",
+   "native": "মৈতৈলোন্",
+   "script": "Bengali-Assamese",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Not measured",
+    "wer": null,
+    "cer": null,
+    "test_set": null,
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "mr",
+   "name": "Marathi",
+   "native": "मराठी",
+   "script": "Devanagari",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Good",
+    "wer": 19.42,
+    "cer": 7.28,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers read as words",
+   "remeasure": false
+  },
+  {
+   "code": "ne",
+   "name": "Nepali",
+   "native": "नेपाली",
+   "script": "Devanagari",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Fair",
+    "wer": 26.3,
+    "cer": 8.29,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "or",
+   "name": "Odia",
+   "native": "ଓଡ଼ିଆ",
+   "script": "Odia",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Good",
+    "wer": 18.26,
+    "cer": 3.94,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "pa",
+   "name": "Punjabi",
+   "native": "ਪੰਜਾਬੀ",
+   "script": "Gurmukhi",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Good",
+    "wer": 15.47,
+    "cer": 7.85,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": "Not an official Indic Parler-TTS language; may not work well."
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "sa",
+   "name": "Sanskrit",
+   "native": "संस्कृतम्",
+   "script": "Devanagari",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Not measured",
+    "wer": null,
+    "cer": null,
+    "test_set": null,
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "sat",
+   "name": "Santali",
+   "native": "ᱥᱟᱱᱛᱟᱲᱤ",
+   "script": "Ol Chiki",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Not measured",
+    "wer": null,
+    "cer": null,
+    "test_set": null,
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "sd",
+   "name": "Sindhi",
+   "native": "سنڌي",
+   "script": "Perso-Arabic",
+   "dir": "rtl",
+   "scheduled": true,
+   "stt": {
+    "tier": "Experimental",
+    "wer": 102.86,
+    "cer": 98.11,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": "Output comes out in a different script from the one Sindhi readers expect; experimental."
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "ta",
+   "name": "Tamil",
+   "native": "தமிழ்",
+   "script": "Tamil",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Good",
+    "wer": 21.26,
+    "cer": 6.67,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers read as words",
+   "remeasure": false
+  },
+  {
+   "code": "te",
+   "name": "Telugu",
+   "native": "తెలుగు",
+   "script": "Telugu",
+   "dir": "ltr",
+   "scheduled": true,
+   "stt": {
+    "tier": "Good",
+    "wer": 20.59,
+    "cer": 7.28,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers read as words",
+   "remeasure": false
+  },
+  {
+   "code": "ur",
+   "name": "Urdu",
+   "native": "اردو",
+   "script": "Perso-Arabic",
+   "dir": "rtl",
+   "scheduled": true,
+   "stt": {
+    "tier": "Good",
+    "wer": 15.78,
+    "cer": 5.29,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "IndicConformer-600M (ONNX)",
+    "note": "Pin language=\"ur\" for Urdu script; auto-detect usually answers Hindi."
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    }
+   },
+   "numbers": "Numbers kept as digits",
+   "remeasure": false
+  },
+  {
+   "code": "en",
+   "name": "English",
+   "native": "English",
+   "script": "Latin",
+   "dir": "ltr",
+   "scheduled": false,
+   "stt": {
+    "tier": "Good",
+    "wer": 6.49,
+    "cer": 3.96,
+    "test_set": "FLEURS test, 25 clips (natural speech)",
+    "engine": "Whisper (English engine, [whisper] extra)",
+    "note": null
+   },
+   "tts": {
+    "studio": {
+     "voice": "Studio voice (Indic Parler-TTS)",
+     "quality": "Development only in this version",
+     "note": null
+    },
+    "light": {
+     "voice": "Kokoro",
+     "quality": "Good",
+     "note": null
+    }
+   },
+   "numbers": "Numbers read as words",
+   "remeasure": false
+  }
+ ]
+}

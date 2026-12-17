@@ -1,0 +1,201 @@
+Sunbol
+Copyright (c) 2026 Sunbol contributors
+Licensed under the MIT License (see LICENSE).
+
+Sunbol downloads and uses the following models at run time. They are not
+included in Sunbol's source code or wheel. Full licence table: MODEL_LICENSES.md.
+
+- IndicConformer 600M multilingual, AI4Bharat (IIT Madras). MIT License.
+- Indic Parler-TTS, AI4Bharat. Apache License 2.0.
+- IndicXlit, AI4Bharat. MIT License.
+- Kokoro-82M by hexgrad, ONNX export by onnx-community. Apache License 2.0.
+- Whisper, OpenAI. MIT License. CTranslate2 conversions by Systran and Dropbox. MIT License.
+- Silero VAD, Silero Team. MIT License.
+- flan-t5-large tokenizer files, Google. Apache License 2.0.
+
+Sunbol is an independent project. It is not affiliated with or endorsed by
+AI4Bharat, IIT Madras, OpenAI, Hugging Face, Google, hexgrad or Silero.
+
+Sunbol depends on separately installed packages under their own licences (see
+MODEL_LICENSES.md). Some of their binary wheels bundle native libraries under
+the LGPL or GPL: libsndfile and its codecs (LGPL) in soundfile; and FFmpeg
+(LGPL-3.0-or-later), x264 and x265 (GPL-2.0-or-later), gnutls, nettle, gmp and
+libunistring (LGPL) in PyAV, which pip installs from PyPI only with the
+optional [whisper] extra. Sunbol does not modify them. Sunbol's demo Space and
+Docker image do not include PyAV or ffmpeg. They do include GCC runtime
+libraries bundled by numpy (libgfortran) and ctranslate2 (libgomp), licensed
+GPL-3.0-or-later with the GCC Runtime Library Exception 3.1. They carry the
+licence texts of the libraries they include in
+/usr/share/licenses/sunbol-thirdparty/. Source code for every library is
+available from its project (links in that folder).
+
+Evaluation data
+---------------
+Sunbol's published scores were measured on the data sets below. No audio and no
+transcript from any of them is in Sunbol's source code, wheel, npm package,
+Docker image or demo. Only scores (numbers) are published.
+
+- FLEURS: Conneau, A., Ma, M., Khanuja, S., Zhang, Y., Axelrod, V., Dalmia, S.,
+  Riesa, J., Rivera, C., Bapna, A. (2022). FLEURS: Few-shot Learning Evaluation
+  of Universal Representations of Speech. https://huggingface.co/datasets/google/fleurs
+  Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+- Kathbath (noisy test set), AI4Bharat. Javed, T., Bhogale, K., Raman, A.,
+  Kunchukuttan, A., Kumar, P., Khapra, M. M. (2022). IndicSUPERB: A Speech
+  Processing Universal Performance Benchmark for Indian languages.
+  https://github.com/AI4Bharat/IndicSUPERB
+  Licence: stated differently in different places (CC0 for the packaging in the
+  IndicSUPERB README; CC BY 4.0 on the Hugging Face dataset card). Sunbol treats
+  it at the strictest of these and uses it for evaluation only.
+- MUCS 2021 Hindi-English code-switching test (OpenSLR 104),
+  https://www.openslr.org/104/. Licence: CC BY-SA 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/). Evaluation only.
+- FSD50K: Fonseca, E., Favory, X., Pons, J., Font, F., Serra, X. (2022).
+  FSD50K: An Open Dataset of Human-Labeled Sound Events. DOI 10.5281/zenodo.4060432.
+  Dataset compilation and labels: CC BY 4.0. Each audio clip has its own licence
+  set by its Freesound uploader; Sunbol uses only CC0 and CC BY clips (each
+  clip's licence version is listed below), and credits each CC BY clip below.
+- MS-SNSD (Reddy et al., 2019), https://github.com/microsoft/MS-SNSD (code: MIT).
+  Sunbol uses only noise types that MS-SNSD sources from Freesound, which its
+  README states are CC0 (https://creativecommons.org/publicdomain/zero/1.0/).
+- DEMAND: Thiemann, J., Ito, N., Vincent, E. (2013). DEMAND: a collection of
+  multi-channel recordings of acoustic noise in diverse environments.
+  DOI 10.5281/zenodo.1227121. The Zenodo record states two licences: CC BY 4.0
+  (rights field) and CC BY-SA 3.0 Unported (description). Sunbol follows the
+  stricter one and uses it for evaluation only.
+- OpenSLR 28, Room Impulse Response and Noise Database (Ko, Peddinti, Povey,
+  Seltzer, Khudanpur, 2017), https://www.openslr.org/28/, including RWCP,
+  REVERB 2014 and Aachen AIR responses. Licence as stated by OpenSLR: Apache
+  License 2.0.
+
+FSD50K clips under CC BY
+------------------------
+Each clip below is licensed by the person named under the Creative Commons
+Attribution licence version shown on its own line. Sunbol mixed these clips
+with speech on its own computers to measure accuracy, and has not shared the
+clips or the mixtures. The list is written by tools/fill_notice.py from
+eval/data/noise_sources.json; do not edit it by hand.
+
+=== BEGIN FSD50K CC BY CLIPS (generated) ===
+"playa_loop.wav" by plagasul (https://freesound.org/s/100/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"RBH_Household_disposal 03.wav" by RHumphries (https://freesound.org/s/1001/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"RBH_Household_faucet 03.wav" by RHumphries (https://freesound.org/s/1017/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"RBH_Household_shower 02.wav" by RHumphries (https://freesound.org/s/1037/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"rbh Harley by 02.wav" by RHumphries (https://freesound.org/s/1043/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"rbh Harley by 04.wav" by RHumphries (https://freesound.org/s/1045/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"rbh Harley by 05.wav" by RHumphries (https://freesound.org/s/1046/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"161102F.mp3" by Freed (https://freesound.org/s/1103/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"arpegio2.wav" by plagasul (https://freesound.org/s/1283/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"140903G.mp3" by Freed (https://freesound.org/s/1290/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"rbh Le Mans passby 03.wav" by RHumphries (https://freesound.org/s/1928/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"rbh 126bpm Tabla 06.wav" by RHumphries (https://freesound.org/s/1979/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"rbh 126bpm tabla 10.wav" by RHumphries (https://freesound.org/s/1986/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"TrumpetLoop01.aif" by Synapse (https://freesound.org/s/2323/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"rbh thunder_03.wav" by RHumphries (https://freesound.org/s/2525/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"rbh thunder_04 Distorted.wav" by RHumphries (https://freesound.org/s/2526/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"rbh thunder_07.wav" by RHumphries (https://freesound.org/s/2529/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"rbh thunder_09.wav" by RHumphries (https://freesound.org/s/2531/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"rbh thunder_13.wav" by RHumphries (https://freesound.org/s/2535/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"perc - emperor_gong.wav" by room (https://freesound.org/s/7417/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"220403B.mp3" by Freed (https://freesound.org/s/11361/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"distant horn.wav" by Leady (https://freesound.org/s/12736/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"birds3.aif" by man (https://freesound.org/s/14614/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"water from the tap.wav" by laurent (https://freesound.org/s/15473/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"clean riff.mp3" by eriatarka (https://freesound.org/s/15753/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"sw_thunder_02.wav" by jppi_Stu (https://freesound.org/s/16783/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"wind.wav" by mattfl (https://freesound.org/s/16799/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"lg wind2.wav" by lgarrett (https://freesound.org/s/17140/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"lg wind4.wav" by lgarrett (https://freesound.org/s/17148/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"lg fire5.wav" by lgarrett (https://freesound.org/s/17150/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"ESM04-E01-Tones.mp3" by Freed (https://freesound.org/s/19648/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"PAS-L12-Tones.mp3" by Freed (https://freesound.org/s/19683/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"Shower Running.wav" by fogma (https://freesound.org/s/19874/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"Keyboard Key Typing.MP3" by Percy Duke (https://freesound.org/s/23444/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"waterrunning.wav" by hazure (https://freesound.org/s/23710/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"dum dum dummmmm .wav" by Wolfsinger (https://freesound.org/s/25760/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"Cars Passing.wav" by Percy Duke (https://freesound.org/s/25907/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"Cars.wav" by Percy Duke (https://freesound.org/s/25908/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"Mouth Organ - faster take.wav" by fogma (https://freesound.org/s/25943/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"Fanfare.aiff" by tobyk (https://freesound.org/s/26197/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"Birdsong 2.mp3" by Percy Duke (https://freesound.org/s/28022/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"ridecrash.wav" by teleport8 (https://freesound.org/s/28746/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"gongs_grand_couvercle_02.wav" by 2NiD (https://freesound.org/s/33852/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"desk ventilator by fresco.wav" by fresco (https://freesound.org/s/35627/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"spoon in cup.wav" by Wolfsinger (https://freesound.org/s/38957/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"drill 3.wav" by THE_bizniss (https://freesound.org/s/39532/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"bathroom_fan_02.flac" by aesqe (https://freesound.org/s/39834/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"sound001.wav" by Sonjaaa (https://freesound.org/s/48353/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"flaektblad.wav" by fastson (https://freesound.org/s/52758/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"080623 hi-speed handpiece.wav" by BoilingSand (https://freesound.org/s/55731/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"constructiondrill.mp3" by morgantj (https://freesound.org/s/59596/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"japaneseslidingdoors.mp3" by morgantj (https://freesound.org/s/59627/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"Metal Pan Sliding.wav" by samule44 (https://freesound.org/s/96025/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"heavy duty industrial fan.aif" by Tomlija (https://freesound.org/s/105416/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"biz-bathroom-fan-04.wav" by aesqe (https://freesound.org/s/138202/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"biz-bathroom-fan-03.wav" by aesqe (https://freesound.org/s/138203/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"biz-bathroom-fan-02.wav" by aesqe (https://freesound.org/s/138204/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"biz-bathroom-fan-01.wav" by aesqe (https://freesound.org/s/138205/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"biz-refrigerators-06.wav" by aesqe (https://freesound.org/s/138210/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"wind machine" by ibm5155 (https://freesound.org/s/174916/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+"fan sound" by ibm5155 (https://freesound.org/s/174919/), FSD50K (Fonseca et al., 2022)
+  Licence: CC-BY-3.0 (https://creativecommons.org/licenses/by/3.0/)
+=== END FSD50K CC BY CLIPS (generated) ===

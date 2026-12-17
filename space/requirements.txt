@@ -1,0 +1,16 @@
+# Installed by the Dockerfile after the wheel's sha256 is checked against vendor/sunbol.txt.
+# The wheel is a fresh build of this repo made by tools/build_space.sh.
+# No PyAV and no ffmpeg in this image: the page turns every recording and upload
+# into WAV in the browser. faster-whisper is installed separately with --no-deps
+# (it would otherwise pull in PyAV), so its other dependencies are listed here,
+# pinned to the reviewed versions.
+./vendor/sunbol-0.1.0a1-py3-none-any.whl[server]
+ctranslate2==4.9.0
+tokenizers==0.23.3
+huggingface-hub==2.4.0
+hf-xet==1.8.0
+onnxruntime==1.29.0
+tqdm==4.70.1
+# libsndfile versions in licenses/SOURCES.md are for this soundfile wheel.
+soundfile==0.14.0
+numpy==2.5.3

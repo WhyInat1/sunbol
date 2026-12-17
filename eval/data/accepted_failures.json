@@ -1,0 +1,97 @@
+{
+ "acceptance": "owner's written message, logged in the project's private decision record",
+ "bars": [
+  {
+   "bar": "B4.1 noise-only (pinned)",
+   "detail": "2 words on 12/12 non-speech files",
+   "status": "FAIL"
+  },
+  {
+   "bar": "B4.1 noise-only (auto)",
+   "detail": "6 words on 12/12 non-speech files",
+   "status": "FAIL"
+  },
+  {
+   "bar": "B4.1 no-speech (pinned)",
+   "detail": "0 words on 50/50 clips, 0 restorations",
+   "status": "PASS"
+  },
+  {
+   "bar": "B4.1 no-speech (auto)",
+   "detail": "1 words on 50/50 clips, 0 restorations",
+   "status": "FAIL"
+  },
+  {
+   "bar": "B4.2-N windows (pinned)",
+   "detail": "station@10dB: 1 > 0",
+   "status": "FAIL"
+  },
+  {
+   "bar": "B4.4 speed off",
+   "detail": "0 restorations, 0 speed warnings in 2735 speed-off decodes",
+   "status": "PASS"
+  },
+  {
+   "bar": "N1 natural per language",
+   "detail": "15 languages, mode native",
+   "status": "BASELINE SET"
+  },
+  {
+   "bar": "N2 natural pooled Indian",
+   "detail": "pooled Indian WER 18.74 / CER 6.13",
+   "status": "BASELINE SET"
+  },
+  {
+   "bar": "M1 MUCS",
+   "detail": "native WER 53.44 (64 clips)",
+   "status": "BASELINE SET"
+  }
+ ],
+ "freeze_commit": "77665c18be1515c0ca770d944470209a79263b62",
+ "items": [
+  {
+   "accepted_count": 2,
+   "bar": "B4.1a",
+   "file_or_cell": "noise_only/station_1.wav",
+   "gate_bar": "B4.1 noise-only (pinned)",
+   "mode": "pinned",
+   "observed_c3_count": 2,
+   "status": "FAIL"
+  },
+  {
+   "accepted_count": 6,
+   "bar": "B4.1a",
+   "file_or_cell": "noise_only/station_1.wav",
+   "gate_bar": "B4.1 noise-only (auto)",
+   "mode": "auto",
+   "observed_c3_count": 6,
+   "status": "FAIL"
+  },
+  {
+   "accepted_count": 2,
+   "bar": "B4.1b",
+   "file_or_cell": "nospeech/14_23710.wav",
+   "gate_bar": "B4.1 no-speech (auto)",
+   "mode": "auto",
+   "note": "Main measurement run: 1 word (\"You\"). The timestamps-off line and the first automatic-mode repeat gave 2 (\"Thank you.\"). Accepted count = the highest count seen at this commit.",
+   "observed_c3_count": 1,
+   "status": "FAIL"
+  },
+  {
+   "accepted_count": 1,
+   "bar": "B4.2-N",
+   "clip": "grid/station/10dB/te_057.wav",
+   "file_or_cell": "station/10dB",
+   "gate_bar": "B4.2-N windows (pinned)",
+   "mode": "pinned",
+   "observed_c3_count": 1,
+   "status": "FAIL"
+  }
+ ],
+ "message_verbatim": "Question: Sunbol: do you accept these 4 failed release checks for Sunbol v0.1 (RC-3, commit 77665c1), disclosed in the README, where no count may go up and any new failing file or cell comes back to you? 1) B4.1a, language set (pinned): station_1, up to 2 words. 2) B4.1a, automatic language: station_1, up to 6 words. 3) B4.1b, automatic language: 14_23710, up to 2 words (\"Thank you.\" or \"You\"). 4) B4.2-N: station noise at 10 dB, te_057, 1 word (a real first word marked early). Set the baseline on this basis. Answer: I accept these 4",
+ "overall": "FAIL",
+ "received_at_ist": "2026-12-10T01:27+05:30",
+ "rule": "Release rules: a baseline with failing bars only under the owner's written acceptance naming bar, file or cell, and count. The failed bars stay FAIL in every record. Counts may not rise; any new failing file or cell is a FAIL.",
+ "run": "rc3-77665c1",
+ "schema": 1
+}

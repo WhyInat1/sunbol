@@ -1,0 +1,597 @@
+{
+ "archives": {
+  "Hindi-English_test.tar.gz": {
+   "bytes": 443929204,
+   "pinned": "first fetch (no upstream checksum)",
+   "sha256": "93e358b3bf8233a897fcd353c1f4f98fdda6b8c01b7eed17a70c7dd26e984b37"
+  }
+ },
+ "credit": "MUCS 2021 Multilingual and Code-Switching ASR Challenge, Hindi-English sub-task 2 (Diwan et al., 2021), OpenSLR SLR104, CC BY-SA 4.0",
+ "dataset": "MUCS 2021 (OpenSLR 104), Hindi-English test; evaluation only, not redistributed",
+ "files": {
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0000.wav": {
+   "bytes": 256044,
+   "end": 8.0,
+   "idx": 1,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "e9f1f61677ffe2fce0ff44f51730bf27e3f0ee415a3f87a102687c63824055ad",
+   "start": 0.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0000"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0001.wav": {
+   "bytes": 416044,
+   "end": 21.0,
+   "idx": 2,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "1ac4c13b024a99a2fd5d3d2299a08e5ec72375201f251602efaeecf5c2c34d1f",
+   "start": 8.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0001"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0002.wav": {
+   "bytes": 256044,
+   "end": 29.0,
+   "idx": 3,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "25c4ff1170ddcf2dce6c6b3320478e726fdd356c1931e2c7c680930f0f6d46a1",
+   "start": 21.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0002"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0003.wav": {
+   "bytes": 192044,
+   "end": 35.0,
+   "idx": 4,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "c811e5fab7df6caa286c34fe3318fbb5afd6f211b0a1987404ed896aa7400251",
+   "start": 29.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0003"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0004.wav": {
+   "bytes": 128044,
+   "end": 39.0,
+   "idx": 5,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "89af80a3d995e11db8c14e24a374e9e5d9f6dbba95720c388c1560633ec5f794",
+   "start": 35.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0004"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0005.wav": {
+   "bytes": 160044,
+   "end": 44.0,
+   "idx": 6,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "bd02061dcc15cdead7be496033c32aafe6a7b1bb244860241cb4788e6b72ee75",
+   "start": 39.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0005"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0006.wav": {
+   "bytes": 160044,
+   "end": 49.0,
+   "idx": 7,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "bf33062437d3fb4e0582242448b9e42738c8775c2fe41ca3a3c1f14e185d9850",
+   "start": 44.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0006"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0007.wav": {
+   "bytes": 96044,
+   "end": 52.0,
+   "idx": 8,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "cd1cff5aa33d2909384991ae8781cf3755777f59780ec6492d43526c8c95f457",
+   "start": 49.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0007"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0008.wav": {
+   "bytes": 96044,
+   "end": 55.0,
+   "idx": 9,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "3933616ba927f7974505c0c700ab593a8eb4dbf66bdb45126a9637dbe6d2549e",
+   "start": 52.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0008"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0009.wav": {
+   "bytes": 256044,
+   "end": 63.0,
+   "idx": 10,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "0a2b5babbdaa2ea815bddc50e135f3e00ed329c7b706d9bf6a1e68a4a086464f",
+   "start": 55.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0009"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0010.wav": {
+   "bytes": 224044,
+   "end": 70.0,
+   "idx": 11,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "883d61fa176dd89f2fb37800a97f146248554c14bf06c0f63264599ff799952b",
+   "start": 63.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0010"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0011.wav": {
+   "bytes": 128044,
+   "end": 74.0,
+   "idx": 12,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "d231e188a2b45a462e8201c319904d79df2e7ff3f1c111461cc32804896a17b0",
+   "start": 70.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0011"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0012.wav": {
+   "bytes": 160044,
+   "end": 79.0,
+   "idx": 13,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "d22ba79ce2bbd5126d338ba57cd5017669666489f1b31f96f890ce6ad33a5df3",
+   "start": 74.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0012"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0013.wav": {
+   "bytes": 128044,
+   "end": 83.0,
+   "idx": 14,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "bdd9d6a9476b8273ec8b852b2b7fb293144210d4d10ecf8d92d55c93031f1ef4",
+   "start": 79.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0013"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0014.wav": {
+   "bytes": 96044,
+   "end": 86.0,
+   "idx": 15,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "23c0acb3d3498eaf28977217659c97aecfb4b780202cf17b6ba933f6d94fc675",
+   "start": 83.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0014"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0015.wav": {
+   "bytes": 256044,
+   "end": 94.0,
+   "idx": 16,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "82427eeef6cf4821da1311066fcab841496da4358ef459b79823a3ff6a013608",
+   "start": 86.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0015"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0016.wav": {
+   "bytes": 192044,
+   "end": 100.0,
+   "idx": 17,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "d329b98d6de208925b362a1370228056a628d101435a7f03c19f53d63d3270d9",
+   "start": 94.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0016"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0017.wav": {
+   "bytes": 96044,
+   "end": 103.0,
+   "idx": 18,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "611bcf128a72aa2f73d4d574bb2dd7d0979af1c0261ee165828b14b1b5674779",
+   "start": 100.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0017"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0018.wav": {
+   "bytes": 160044,
+   "end": 108.0,
+   "idx": 19,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "765b3153adc8091f4a1a2be3d7c3111ec9171cfa7fdcd63faf9c79ac9fb53431",
+   "start": 103.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0018"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0019.wav": {
+   "bytes": 224044,
+   "end": 115.0,
+   "idx": 20,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "f5911c7dbed214098569789bea11358305806e1dd79f8a24fa24fdafa2713ab2",
+   "start": 108.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0019"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0020.wav": {
+   "bytes": 224044,
+   "end": 122.0,
+   "idx": 21,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "af0d0f5af30995bc15580be835f72deae451e621e92145282ac4cc6b79137fef",
+   "start": 115.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0020"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0021.wav": {
+   "bytes": 96044,
+   "end": 125.0,
+   "idx": 22,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "c8564780db87a193e90201a01a8d3d9fad32427449ebdfc595b9105a176b2b92",
+   "start": 122.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0021"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0022.wav": {
+   "bytes": 160044,
+   "end": 130.0,
+   "idx": 23,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "67ea9c025616ed72403afb4ea54574b67fcd728a78458965d656256e767ce99c",
+   "start": 125.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0022"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0023.wav": {
+   "bytes": 224044,
+   "end": 137.0,
+   "idx": 24,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "638af3d788a6c3270e11e938f3bdcf23f7391b8cb230f0f445f94080c47b9289",
+   "start": 130.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0023"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0024.wav": {
+   "bytes": 192044,
+   "end": 143.0,
+   "idx": 25,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "9f281df605e78f40f77670925f34036dbf1f37b253bdc5d39ffcfa178bf0b45f",
+   "start": 137.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0024"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0025.wav": {
+   "bytes": 96044,
+   "end": 146.0,
+   "idx": 26,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "8908e30dd489aacdea8df00d11ea13545a52684c19b070006a8d1fabe69741ba",
+   "start": 143.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0025"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0026.wav": {
+   "bytes": 128044,
+   "end": 150.0,
+   "idx": 27,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "ef3ad808ddcd8c006103fb4c6b28a2956e3d03325cee9db5fcf88f8c59f1cfd4",
+   "start": 146.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0026"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0027.wav": {
+   "bytes": 160044,
+   "end": 155.0,
+   "idx": 28,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "95ac2eb003e254846f50c17a893b02af1881789106ed67ccbc5f25758ce1a5de",
+   "start": 150.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0027"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0028.wav": {
+   "bytes": 224044,
+   "end": 162.0,
+   "idx": 29,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "f6cf06703fc4e489d04e83dcc44bb6f8312b0e42115b0e79104efe4f5e170683",
+   "start": 155.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0028"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0029.wav": {
+   "bytes": 256044,
+   "end": 170.0,
+   "idx": 30,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "169f90edb0d339e8c394f9e6e19b775deb603e6e19b348f56620eeda8e6c4400",
+   "start": 162.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0029"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0030.wav": {
+   "bytes": 224044,
+   "end": 177.0,
+   "idx": 31,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "2466e0c21b4ca7e374a11a6e3e0a0b005ce4c47464a4bfc097e2adeaa814a81a",
+   "start": 170.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0030"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0031.wav": {
+   "bytes": 128044,
+   "end": 181.0,
+   "idx": 32,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "86dce0c15f7022689594b8fc75ffd1878ed7a34db1d56ca1dfa275d0a58df1f3",
+   "start": 177.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0031"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0032.wav": {
+   "bytes": 96044,
+   "end": 184.0,
+   "idx": 33,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "0a9e6284528e2e8ad6839d3ab7951de6956ab77d5cf5662ee23fbcd41ee99e17",
+   "start": 181.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0032"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0033.wav": {
+   "bytes": 160044,
+   "end": 189.0,
+   "idx": 34,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "3506e0d06ed1d7f846bcc903017e0e563d65e293976fc71abc4bb9924fa568f3",
+   "start": 184.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0033"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0034.wav": {
+   "bytes": 192044,
+   "end": 195.0,
+   "idx": 35,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "fa7f2346f760418064013913808ece6492527e25c702ebdbf595094d6af7e86f",
+   "start": 189.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0034"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0035.wav": {
+   "bytes": 160044,
+   "end": 200.0,
+   "idx": 36,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "9dc0896a0520c01cfacf0371fa5316df2f9e9a13317b4b56403024368c8a344d",
+   "start": 195.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0035"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0036.wav": {
+   "bytes": 128044,
+   "end": 204.0,
+   "idx": 37,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "aec4b7605bd5d594cc562e2289bc8be6a3632dd2861ebeb428a5bd34a468125a",
+   "start": 200.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0036"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0037.wav": {
+   "bytes": 416044,
+   "end": 217.0,
+   "idx": 38,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "85da477e28694de3f41ded234dd1bf6ed96ecf779aa29d36194010eaf20da370",
+   "start": 204.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0037"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0038.wav": {
+   "bytes": 192044,
+   "end": 223.0,
+   "idx": 39,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "5186c3c0bb27557ea406eee998d39767f5a52168c739b03ef1e72b71275a4922",
+   "start": 217.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0038"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0039.wav": {
+   "bytes": 288044,
+   "end": 232.0,
+   "idx": 40,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "b525f167ab6c35f98c6a41d808e880a0236392c3b3334cb5d0aef027f409c533",
+   "start": 223.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0039"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0040.wav": {
+   "bytes": 128044,
+   "end": 236.0,
+   "idx": 41,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "e67ff70ada146ecd03cd46065cb26312c0620ed2e6f9992928426e5327c0228e",
+   "start": 232.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0040"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0041.wav": {
+   "bytes": 96044,
+   "end": 239.0,
+   "idx": 42,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "cad342d5207505d7defc38f08afb7c01c53207c4a838a03c74e656eaf2b1ed0c",
+   "start": 236.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0041"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0042.wav": {
+   "bytes": 96044,
+   "end": 242.0,
+   "idx": 43,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "978425d254a50d3263cd515e871df982add48ac0c6295ba1fa5443a9021d994f",
+   "start": 239.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0042"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0043.wav": {
+   "bytes": 224044,
+   "end": 249.0,
+   "idx": 44,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "0c678cbb5939bbc21bc9a856ab5d89ef301abd4015ed3e9cefbce731d0f167a6",
+   "start": 242.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0043"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0044.wav": {
+   "bytes": 160044,
+   "end": 254.0,
+   "idx": 45,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "d51aae838c065fd3f4a4647f105b101af1d0c2089bd217b10452e9c482f09f67",
+   "start": 249.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0044"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0045.wav": {
+   "bytes": 160044,
+   "end": 259.0,
+   "idx": 46,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "563d77f82e6cba7168a31597f46a552b231854009f0b6099ae9895aa26e26adf",
+   "start": 254.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0045"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0046.wav": {
+   "bytes": 192044,
+   "end": 265.0,
+   "idx": 47,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "e67747b62a4416fc82187b277fee306ef6cd6acbc169fc5e502a722515b01e4d",
+   "start": 259.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0046"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0047.wav": {
+   "bytes": 160044,
+   "end": 270.0,
+   "idx": 48,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "d2d0afd275993f1da748a1cc87dc5fb2571750fee463f1011ac9943fe1dd375b",
+   "start": 265.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0047"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0048.wav": {
+   "bytes": 224044,
+   "end": 277.0,
+   "idx": 49,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "9764a5be211c53ab62ad601547c333375aae289e2b8c9625dd91acd8998c7612",
+   "start": 270.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0048"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0049.wav": {
+   "bytes": 96044,
+   "end": 280.0,
+   "idx": 50,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "ba386abd5abebd7dca1b84025006e804e45c47ecfd0d5a237bccf7dfc36fc49f",
+   "start": 277.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0049"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0050.wav": {
+   "bytes": 96044,
+   "end": 283.0,
+   "idx": 51,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "b63e60fa024d55976d39ea243b400ba9d462ef741d513d80520bd74410a663d2",
+   "start": 280.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0050"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0051.wav": {
+   "bytes": 224044,
+   "end": 290.0,
+   "idx": 52,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "3d070fe5ce18944541eb80e234df5a7b22a210005de923d8001b0b9751be550b",
+   "start": 283.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0051"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0052.wav": {
+   "bytes": 96044,
+   "end": 293.0,
+   "idx": 53,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "78ecd5dbd853f8d412ca6463bef4f8760c3fb83fadd2ac2deb113519fe1b36fb",
+   "start": 290.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0052"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0053.wav": {
+   "bytes": 160044,
+   "end": 298.0,
+   "idx": 54,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "f0e1679ce83b88e43259b5e05c0e688b11260ba449e8a6a2041492cc6d755692",
+   "start": 293.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0053"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0054.wav": {
+   "bytes": 160044,
+   "end": 303.0,
+   "idx": 55,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "eb710814427b85af1e351cd9df0b20041f7d7f15dde6cbe97a3727327087daf9",
+   "start": 298.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0054"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0055.wav": {
+   "bytes": 96044,
+   "end": 306.0,
+   "idx": 56,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "6aa6435ce66bf15830d157a4b7b187887cdd0a8952446b60416a88d19f7059e6",
+   "start": 303.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0055"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0056.wav": {
+   "bytes": 64044,
+   "end": 308.0,
+   "idx": 57,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "a6a5e8f16cf97d66c96f8decb6c93070244d043f9ac0b7e97a1b0244f2ae6607",
+   "start": 306.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0056"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0057.wav": {
+   "bytes": 96044,
+   "end": 311.0,
+   "idx": 58,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "d1f979325279ba74c35d354eefda421a857b84947549fd4283b69c97583c2a05",
+   "start": 308.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0057"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0058.wav": {
+   "bytes": 416044,
+   "end": 324.0,
+   "idx": 59,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "cf8ffe657d526f216f938d753f13b7ebaec1c3742864cff6a713ac4a36b000e5",
+   "start": 311.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0058"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0059.wav": {
+   "bytes": 128044,
+   "end": 328.0,
+   "idx": 60,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "0e8602539555d7b5aab7940ae5b21cf70952b52d3ad730af57bcdb53787e0d51",
+   "start": 324.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0059"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0060.wav": {
+   "bytes": 96044,
+   "end": 331.0,
+   "idx": 61,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "6a910d00de3f77b667a6e043e309d797f2d11cb999a22fc71f2d7ba50bf85029",
+   "start": 328.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0060"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0061.wav": {
+   "bytes": 128044,
+   "end": 335.0,
+   "idx": 62,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "d3fc35835334a95381929c4cd2161a901e602d14fff48125dada57ca433cbe5b",
+   "start": 331.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0061"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0062.wav": {
+   "bytes": 128044,
+   "end": 339.0,
+   "idx": 63,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "2b23d475d9ec4d137fbd05819b411bfcc947f253853dd0962c7078eb52d2780a",
+   "start": 335.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0062"
+  },
+  "mucs/103085_w5Jyq3XMbb3WwiKQ_0063.wav": {
+   "bytes": 192044,
+   "end": 345.0,
+   "idx": 64,
+   "recording": "w5Jyq3XMbb3WwiKQ",
+   "sha256": "1fd728c7a1c410ea2663c1ed6ebd8113cd89af1e8844bd7e158dc27deb82aded",
+   "start": 339.0,
+   "utt": "103085_w5Jyq3XMbb3WwiKQ_0063"
+  }
+ },
+ "licence": "CC BY-SA 4.0",
+ "n_files": 64,
+ "name": "mucs",
+ "note": "no transcript text in git",
+ "schema": 1,
+ "selection": "first 64 utterance ids (sorted) of the test text file",
+ "source": "https://www.openslr.org/resources/104/Hindi-English_test.tar.gz",
+ "total_bytes": 11042816
+}

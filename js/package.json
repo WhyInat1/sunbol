@@ -1,0 +1,53 @@
+{
+  "name": "sunbol",
+  "version": "0.1.0-alpha.1",
+  "description": "Client for Sunbol: speech to text and text to speech for Indian languages and English, on your own computer.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "speech-to-text",
+    "text-to-speech",
+    "indian-languages",
+    "hindi",
+    "asr",
+    "tts",
+    "openai-compatible"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WhyInat1/sunbol.git"
+  },
+  "homepage": "https://github.com/WhyInat1/sunbol/tree/main/js#readme",
+  "bugs": {
+    "url": "https://github.com/WhyInat1/sunbol/issues"
+  },
+  "scripts": {
+    "build": "node scripts/clean.mjs && tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "check-pack": "node scripts/check-pack.mjs",
+    "prepack": "node scripts/copy-license.mjs && npm run build && npm run check-pack"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}
